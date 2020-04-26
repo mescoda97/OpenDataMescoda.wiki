@@ -20,7 +20,7 @@ Al ser una crida GET, els paràmetres han d'anar a la URL. Si fos POST, anirien 
 
 | Description |
 | ------------- |
-| Llista de les vivendes amb tota la seva informació |
+| Llista de tots el barris de Barcelona |
 
 
 Aquesta response retorna les dades en format JSON, però podria tenir altres formats (XML, plain text):
@@ -31,7 +31,7 @@ Aquesta response retorna les dades en format JSON, però podria tenir altres for
 
 | Description |
 | ------------- |
-| Retorna tot el llistat de les vivendes amb la seva informació corresponent |
+| Retorna el llistat de tots el barris |
 
 
 # show
@@ -40,24 +40,23 @@ Al ser una crida GET, els paràmetres han d'anar a la URL. Si fos POST, anirien 
 
 | Request |
 | ------------- |
-| GET /vivendes/show/{id} |
+| GET /vivendes/show|
 
-| Param | Values | Description |
-| ------------- | ------------- | ------------- |
-| id  | integer  | ID del barri del que volem saber les seves dades |
+| Description |
+| ------------- |
+| Totes les dades d'un barri en concret |
 
 
 Aquesta response retorna les dades en format JSON, però podria tenir altres formats (XML, plain text):
 
 | Response : JSON |
 | ------------- |
-| GET /vivendes/show/{id} |
+| GET /vivendes/show|
 
-| Param | Values | Description |
-| ------------- | ------------- | ------------- |
-| status | "OK" / "ERROR"  | Estat intern de la consulta/acció |
-| vivendes  | integer  | Llistat de vivendes d'un barri en concret |
-| id  | integer  | ID del barri del que volem saber les seves dades |
+| Description |
+| ------------- |
+| Retorna totes les dades d'un barri en concret |
+
 
 
 
@@ -65,20 +64,18 @@ Aquesta response retorna les dades en format JSON, però podria tenir altres for
 
 | Request |
 | ------------- |
-| GET /vivendes/show/edit/{id} |
+| GET /vivendes/show/edit|
 
-| Param | Values | Description |
-| ------------- | ------------- | ------------- |
-| id  | integer  | ID del barri del que volem saber les seves dades |
+| Description |
+| ------------- |
+| Barri del que volem saber el preu del sòl i any |
 
 
 
 | Response : JSON |
 | ------------- |
-| GET /vivendes/show/edit/{id} |
+| GET /vivendes/show/edit|
 
-| Param | Values | Description |
-| ------------- | ------------- | ------------- |
-| status | "OK" / "ERROR"  | Estat intern de la consulta/acció |
-| vivendes  | integer  | Llistat de vivendes amb el preu del sòl per un barri i any concret |
-| id  | integer  | ID del barri del que volem saber les seves dades |
+| Description |
+| ------------- |
+| Retorna un barri amb el seu preu del sòl i any corresponents |
