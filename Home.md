@@ -10,6 +10,8 @@ Tenim les següents crides:
 
 # index
 
+[Veure codi controllerAPI](https://github.com/mescoda97/OpenDataMescoda/blob/2520bac4415731b7fb8cd44612ce325e092f78db/app/Http/Controllers/controllerAPI.php#L16)
+
 Al ser una crida GET, els paràmetres han d'anar a la URL. Si fos POST, anirien afegits en el cos de la request:
 
 | Request |
